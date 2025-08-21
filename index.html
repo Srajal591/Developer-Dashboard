@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srajal Vishwakarma - Developer Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Header Section -->
+      <div class="header-section">
+        <h1 class="main-title">Developer Dashboard</h1>
+        <p class="welcome-text">Welcome back, Srajal!</p>
+      </div>
+
+      <!-- Profile Section -->
+      <div class="profile-card card">
+        <div class="profile-header">
+          <div class="avatar-container">
+            <div class="avatar">
+              <span class="avatar-text">SV</span>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h2 class="profile-name">Srajal Vishwakarma</h2>
+            <p class="profile-title">Full-Stack Developer & CS Student</p>
+            <div class="badges">
+              <span class="badge badge-secondary">
+                <i data-lucide="graduation-cap"></i>
+                B.Tech CS - RGPV Bhopal
+              </span>
+              <span class="badge badge-outline">
+                <i data-lucide="briefcase"></i>
+                Intern at ADRS Technology
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="profile-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i data-lucide="mail"></i>
+              <span>srajalvishwakarma8@email.com</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>Jabalpur, Madhya Pradesh</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="trophy"></i>
+              <span>Badminton Enthusiast</span>
+            </div>
+          </div>
+          <div class="social-buttons">
+            <a
+              href="https://github.com/Srajal591"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              <i data-lucide="github"></i>
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/srajal-vishwakarma-12260228a/"
+              target="_blank"
+              class="btn btn-outline"
+            >
+              <i data-lucide="linkedin"></i>
+              LinkedIn
+            </a>
+            <a href="mailto:your-email@example.com" class="btn btn-outline">
+              <i data-lucide="mail"></i>
+              Contact
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="stats-grid">
+        <div class="stat-card card">
+          <div class="stat-header">
+            <span class="stat-title">Academic Progress</span>
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-value">Final Year</div>
+            <p class="stat-description">B.Tech Computer Science</p>
+            <div class="progress-bar">
+              <div class="progress-fill" data-progress="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-header">
+            <span class="stat-title">Projects Completed</span>
+            <i data-lucide="code"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-value">12+</div>
+            <p class="stat-description">Full-stack applications</p>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-header">
+            <span class="stat-title">Technologies</span>
+            <i data-lucide="zap"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-value">8+</div>
+            <p class="stat-description">Programming languages & frameworks</p>
+          </div>
+        </div>
+
+        <div class="stat-card card">
+          <div class="stat-header">
+            <span class="stat-title">Internship Status</span>
+            <i data-lucide="briefcase"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-value accent">Active</div>
+            <p class="stat-description">ADRS Technology</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills and Goals Row -->
+      <div class="skills-goals-row">
+        <!-- Technical Skills -->
+        <div class="skills-card card">
+          <div class="card-header">
+            <h3 class="card-title">
+              <i data-lucide="code"></i>
+              Technical Skills
+            </h3>
+          </div>
+          <div class="card-content">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">React.js</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Node.js</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">PHP</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">MongoDB</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Tailwind CSS</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML/CSS</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-progress="95"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Current Goals -->
+        <div class="goals-card card">
+          <div class="card-header">
+            <h3 class="card-title">
+              <i data-lucide="target"></i>
+              Current Goals
+            </h3>
+          </div>
+          <div class="card-content">
+            <div class="goal-item">
+              <div class="goal-dot"></div>
+              <span>Complete B.Tech final year project</span>
+            </div>
+            <div class="goal-item">
+              <div class="goal-dot"></div>
+              <span>Master Machine Learning fundamentals</span>
+            </div>
+            <div class="goal-item">
+              <div class="goal-dot"></div>
+              <span>Contribute to open source projects</span>
+            </div>
+            <div class="goal-item">
+              <div class="goal-dot"></div>
+              <span>Secure full-time developer position</span>
+            </div>
+            <div class="learning-focus">
+              <div class="learning-header">
+                <i data-lucide="book-open"></i>
+                <span>Learning Focus</span>
+              </div>
+              <p>
+                Currently exploring Machine Learning, Computer Networks, and
+                Compiler Design
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Portfolio -->
+      <div class="projects-card card">
+        <div class="card-header">
+          <h3 class="card-title">
+            <i data-lucide="code"></i>
+            Project Portfolio
+          </h3>
+        </div>
+        <div class="card-content">
+          <div class="projects-grid">
+            <div class="project-item">
+              <div class="project-header">
+                <h4 class="project-title">Service Provider Platform</h4>
+                <span class="badge badge-completed">Completed</span>
+              </div>
+              <p class="project-description">
+                Full-stack platform connecting service providers with customers
+              </p>
+              <div class="project-technologies">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">MongoDB</span>
+                <span class="tech-badge">Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header">
+                <h4 class="project-title">Online Voting System</h4>
+                <span class="badge badge-completed">Completed</span>
+              </div>
+              <p class="project-description">
+                Secure digital voting platform with real-time results
+              </p>
+              <div class="project-technologies">
+                <span class="tech-badge">PHP</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">CSS</span>
+              </div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header">
+                <h4 class="project-title">Real Estate Website</h4>
+                <span class="badge badge-progress">In Progress</span>
+              </div>
+              <p class="project-description">
+                Property listing and management system
+              </p>
+              <div class="project-technologies">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header">
+                <h4 class="project-title">Image Converter Tool</h4>
+                <span class="badge badge-completed">Completed</span>
+              </div>
+              <p class="project-description">
+                Web-based image format conversion utility
+              </p>
+              <div class="project-technologies">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Interests -->
+      <div class="interests-card card">
+        <div class="card-header">
+          <h3 class="card-title">
+            <i data-lucide="trophy"></i>
+            Personal Interests & Activities
+          </h3>
+        </div>
+        <div class="card-content">
+          <div class="interests-grid">
+            <div class="interest-item">
+              <i data-lucide="trophy" class="interest-icon accent"></i>
+              <h4 class="interest-title">Badminton</h4>
+              <p class="interest-description">Keeps me energetic and focused</p>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="code" class="interest-icon primary"></i>
+              <h4 class="interest-title">Open Source</h4>
+              <p class="interest-description">
+                Contributing to community projects
+              </p>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="book-open" class="interest-icon secondary"></i>
+              <h4 class="interest-title">Continuous Learning</h4>
+              <p class="interest-description">Exploring new technologies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
